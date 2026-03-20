@@ -1,0 +1,53 @@
+{
+  "id": "google-search-tutorial",
+  "title": "Hur man söker på Google",
+  "subtitle": "En steg-för-steg-guide",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "viewport": { "width": 1280, "height": 720 },
+  "steps": [
+    {
+      "id": "open-google",
+      "action": "navigate",
+      "url": "https://www.google.com",
+      "label": "Öppna Google",
+      "description": "Navigera till google.com",
+      "waitAfter": 2000
+    },
+    {
+      "id": "click-search",
+      "action": "click",
+      "selector": "textarea[name='q']",
+      "label": "Klicka i sökfältet",
+      "description": "Klicka på sökfältet",
+      "callout": { "text": "Sökfältet", "position": "above" },
+      "waitAfter": 800
+    },
+    {
+      "id": "type-query",
+      "action": "type",
+      "selector": "textarea[name='q']",
+      "text": "remotion programmatic video",
+      "typeDelay": 80,
+      "label": "Skriv en sökning",
+      "description": "Skriv det du vill söka efter",
+      "waitAfter": 1000
+    },
+    {
+      "id": "press-enter",
+      "action": "press",
+      "key": "Enter",
+      "label": "Tryck Enter",
+      "description": "Tryck Enter för att söka",
+      "waitAfter": 2000
+    },
+    {
+      "id": "view-results",
+      "action": "wait",
+      "duration": 2000,
+      "label": "Visa sökresultat",
+      "description": "Här ser du sökresultaten"
+    }
+  ]
+}

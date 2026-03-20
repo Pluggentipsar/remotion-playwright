@@ -1,0 +1,33 @@
+{
+  "name": "remotion-playwright",
+  "version": "1.0.0",
+  "description": "Automated tutorial video pipeline — Playwright records, Remotion produces polished videos with overlays",
+  "scripts": {
+    "dev": "npx remotion studio src/index.ts",
+    "build": "npx remotion render src/index.ts Tutorial out/tutorial.mp4",
+    "preview": "npx remotion preview src/index.ts",
+    "record": "npx tsx src/scripts/record.ts",
+    "generate-config": "npx tsx src/scripts/generate-config.ts"
+  },
+  "keywords": ["remotion", "playwright", "tutorial", "video", "screen-recording", "automation"],
+  "author": "Pluggentipsar",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@remotion/cli": "^4.0.438",
+    "@remotion/google-fonts": "^4.0.438",
+    "@remotion/layout-utils": "^4.0.438",
+    "@remotion/media-utils": "^4.0.438",
+    "@remotion/transitions": "^4.0.438",
+    "playwright": "^1.58.2",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "remotion": "^4.0.438"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

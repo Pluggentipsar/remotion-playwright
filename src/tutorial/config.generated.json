@@ -1,0 +1,10 @@
+{
+  "title": "Example Tutorial",
+  "subtitle": "Record something to replace this placeholder",
+  "videoSrc": "",
+  "segments": [],
+  "fps": 30,
+  "stepSlideFrames": 40,
+  "introFrames": 90,
+  "outroFrames": 90
+}
